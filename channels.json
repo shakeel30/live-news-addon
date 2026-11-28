@@ -5,6 +5,7 @@
     { "id": "cnn", "name": "CNN", "handle": "@CNN", "group": "News" },
     { "id": "livenow-fox", "name": "LiveNOW from FOX", "handle": "@LiveNOWFOX", "group": "News" },
     { "id": "abc-news", "name": "ABC News Live", "handle": "@ABCNews", "group": "News" },
-    { "id": "pickleballtv", "name": "PickleballTV", "handle": "@PickleballTV", "group": "Sports" }
+    { "id": "pickleballtv", "name": "PickleballTV", "handle": "@PickleballTV", "group": "Sports" },
+    { "id": "aljazeera-english", "name": "Al Jazeera English", "handle": "@aljazeeraenglish", "group": "News" }
   ]
 }
